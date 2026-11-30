@@ -5,15 +5,15 @@ Describes the contents of the most recently published `crypt010/kopage:latest`.
 
 | | |
 |---|---|
-| Built (UTC) | 2026-11-24 12:25:04 |
-| Image digest | `sha256:d501bdfb915d2c23b86cfe8852e22dff9e6b9da1b0ffde80c87b89597148b82b` |
+| Built (UTC) | 2026-11-30 12:49:32 |
+| Image digest | `sha256:13a78767ca7a13bece33eac57cb3d933332a39b868ce16bca55fcaf1292b7100` |
 | Base image | `php:8.5-apache-trixie` |
-| Base image digest | `sha256:d24a308e0ef159f2abec5fcaf4a5bb7c71c1d5ccc0b92f3c77e69c52173e4e4c` |
+| Base image digest | `sha256:256c25149bca6639f538ece3c5dda90684409227dec546b87ca174950569b8f1` |
 | PHP | 8.5.13 |
 | ionCube Loader | 15.5.1 |
 | Kopage installer | 4.7.2 |
 | Installer sha256 | `0f26ecd276f4a336bd585d71e3d5ed53d1f98832e95d916a46efda98c5c5dcc7` |
-| Source commit | `6ead591cb35ce4e3f4e988d7975db4761730d370` |
+| Source commit | `2a1ed4d0f63c9d35acb2e24bd8b4c461e7884f99` |
 
 ## Installed packages
 
@@ -133,9 +133,9 @@ libuuid1	2.41.5-0+deb13u1
 libxml2	2.12.7+dfsg+really2.9.14-2.1+deb13u3
 libxxhash0	0.8.3-2
 libzip5	1.11.3-2
-libzstd1	1.5.7+dfsg-1
+libzstd1	1.5.7+dfsg-1+deb13u1
 login	1:4.16.0-2+really2.41.5-0+deb13u1
-login.defs	1:4.17.4-2
+login.defs	1:4.17.4-2+deb13u1
 mawk	1.3.4.20250131-1
 media-types	13.0.0
 mount	2.41.5-0+deb13u1
@@ -143,7 +143,7 @@ ncurses-base	6.5+20250216-2
 ncurses-bin	6.5+20250216-2
 openssl	3.5.9-1~deb13u1
 openssl-provider-legacy	3.5.9-1~deb13u1
-passwd	1:4.17.4-2
+passwd	1:4.17.4-2+deb13u1
 perl	5.40.1-6+deb13u1
 perl-base	5.40.1-6+deb13u1
 perl-modules-5.40	5.40.1-6+deb13u1
