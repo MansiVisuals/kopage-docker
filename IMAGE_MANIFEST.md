@@ -5,15 +5,15 @@ Describes the contents of the most recently published `crypt010/kopage:latest`.
 
 | | |
 |---|---|
-| Built (UTC) | 2026-11-30 12:49:32 |
-| Image digest | `sha256:13a78767ca7a13bece33eac57cb3d933332a39b868ce16bca55fcaf1292b7100` |
+| Built (UTC) | 2026-12-07 12:31:59 |
+| Image digest | `sha256:2e724230b4d609224b4fd0048a5459e6932a8433ff2c9a3f58e949f2c72405e4` |
 | Base image | `php:8.5-apache-trixie` |
 | Base image digest | `sha256:256c25149bca6639f538ece3c5dda90684409227dec546b87ca174950569b8f1` |
 | PHP | 8.5.13 |
 | ionCube Loader | 15.5.1 |
 | Kopage installer | 4.7.2 |
 | Installer sha256 | `0f26ecd276f4a336bd585d71e3d5ed53d1f98832e95d916a46efda98c5c5dcc7` |
-| Source commit | `2a1ed4d0f63c9d35acb2e24bd8b4c461e7884f99` |
+| Source commit | `012ccb770ad1110b5303d7f13fe2c29f379b2428` |
 
 ## Installed packages
 
@@ -122,7 +122,7 @@ libsmartcols1	2.41.5-0+deb13u1
 libsodium23	1.0.18-1+deb13u1
 libsqlite3-0	3.46.1-7+deb13u2
 libssh2-1t64	1.11.1-1+deb13u2
-libssl3t64	3.5.9-1~deb13u1
+libssl3t64	3.5.10-1~deb13u1
 libstdc++6	14.2.0-19
 libsystemd0	257.13-1~deb13u1
 libtasn1-6	4.20.0-2+deb13u1
@@ -141,8 +141,8 @@ media-types	13.0.0
 mount	2.41.5-0+deb13u1
 ncurses-base	6.5+20250216-2
 ncurses-bin	6.5+20250216-2
-openssl	3.5.9-1~deb13u1
-openssl-provider-legacy	3.5.9-1~deb13u1
+openssl	3.5.10-1~deb13u1
+openssl-provider-legacy	3.5.10-1~deb13u1
 passwd	1:4.17.4-2+deb13u1
 perl	5.40.1-6+deb13u1
 perl-base	5.40.1-6+deb13u1
